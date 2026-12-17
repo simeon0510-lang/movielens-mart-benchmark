@@ -1,0 +1,17 @@
+{
+  "source_sha256": "06416e597f82b7342361e41163890c81036900f418ad91315590814211dca490",
+  "ratings": 100000,
+  "users": 943,
+  "films": 1682,
+  "first_date": "1997-09-20",
+  "last_date": "1998-04-22",
+  "duckdb": "2.0.1",
+  "python": "3.14.4",
+  "matplotlib": "3.10.8",
+  "numpy": "2.4.3",
+  "os": "Windows-10-10.0.19045-SP0",
+  "cpu": "Intel64 Family 6 Model 151 Stepping 5, GenuineIntel",
+  "repeats": 9,
+  "threads": 1,
+  "generated_at": "2026-12-14T00:10:42+03:00"
+}
